@@ -1,8 +1,8 @@
 # Sales Enablement: Sunglass Time
 
-**Case study · Sales enablement & team training · Retail**
+**Case study · Sales enablement & sales collateral · Retail**
 
-**Sunglass Time** is a Texas sunglass retailer carrying premium eyewear brands. I created the **Eyewear Experience Guide** series to help in-store sales associates talk about each brand with confidence and match the right frame to the right customer.
+**Sunglass Time** is a Texas sunglass retailer carrying premium eyewear brands. I created the **Eyewear Experience Guide** series, a set of printed **sales collateral** that helps in-store sales associates talk about each brand with confidence and match the right frame to the right customer.
 
 ## Result
 
@@ -14,7 +14,7 @@ Premium eyewear customers ask detailed questions about materials, lenses, and br
 
 ## What I built
 
-A printed guide for each of **six premium brands**: Ray-Ban, Gucci, Prada, Versace, Carrera, and Oakley.
+A piece of printed sales collateral for each of **six premium brands**: Ray-Ban, Gucci, Prada, Versace, Carrera, and Oakley.
 
 Each guide has two parts:
 
@@ -71,7 +71,7 @@ For each customer type, associates get:
 
 - **Segmentation:** the same product is pitched differently to different customer types
 - **Messaging:** clear, short talk tracks built around what each customer cares about
-- **Enablement:** materials designed for the people who use them, in the place they use them
+- **Sales collateral that gets used:** designed for the people who use it, in the place they use it
 - **Iteration:** guides improved from frontline feedback
 - **Results:** about 20% higher sales for these brands
 
